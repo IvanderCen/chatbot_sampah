@@ -1,0 +1,196 @@
+{
+  "kamus_normalisasi": {
+    "gmn": "bagaimana",
+    "gimana": "bagaimana",
+    "gk": "tidak",
+    "gak": "tidak",
+    "nggak": "tidak",
+    "ga": "tidak",
+    "bs": "bisa",
+    "klau": "kalau",
+    "klo": "kalau",
+    "yg": "yang",
+    "utk": "untuk",
+    "brp": "berapa",
+    "sekilo": "per kilo",
+    "kg": "kilo",
+    "kilogram": "kilo",
+    "min": "admin",
+    "makasih": "terima kasih",
+    "thx": "terima kasih",
+    "dmn": "di mana",
+    "dimana": "di mana",
+    "kresek": "kantong plastik",
+    "beling": "botol kaca",
+    "aoa": "apa",
+    "klalo": "kalau"
+  },
+  "database_sampah": {
+    "kardus mi instan": [
+      "Anorganik (Kertas/Karton)",
+      "Rp1.500 - Rp2.000 / kg",
+      "Lepas selotip plastik lalu lipat rapi."
+    ],
+    "kardus": [
+      "Anorganik (Kertas/Karton)",
+      "Rp1.500 - Rp2.000 / kg",
+      "Pastikan dalam kondisi kering dan dilipat."
+    ],
+    "botol plastik bening": [
+      "Anorganik (Plastik PET)",
+      "Rp3.000 - Rp3.500 / kg",
+      "Lepas label merek, pisahkano, kalw, klw, kalaw, k tutup, dan pipihkan."
+    ],
+    "botol plastik": [
+      "Anorganik (Plastik PET)",
+      "Rp2.500 - Rp3.500 / kg",
+      "Kosongkan isi, bilas ringan, dan pipihkan."
+    ],
+    "kantong plastik": [
+      "Anorganik (Plastik HDPE/LDPE)",
+      "Rp1.000 - Rp1.500 / kg",
+      "Pastikan plastik bersih dan tidak terkena minyak."
+    ],
+    "kaleng bekas": [
+      "Anorganik (Logam)",
+      "Rp1.800 - Rp2.500 / kg",
+      "Cuci bersih bagian dalam, keringkan, lalu setor ke Bank Sampah."
+    ],
+    "kaleng sarden": [
+      "Anorganik (Logam)",
+      "Rp1.800 - Rp2.500 / kg",
+      "Cuci bersih sisa saus agar tidak berbau."
+    ],
+    "kaleng aluminium": [
+      "Anorganik (Logam)",
+      "Rp10.000 - Rp12.000 / kg",
+      "Bilas dan remukkan agar hemat tempat."
+    ],
+    "botol kaca": [
+      "Anorganik (Kaca)",
+      "Rp500 - Rp1.000 / kg",
+      "Pastikan botol masih utuh (tidak pecah) dan bersih."
+    ],
+    "kertas koran": [
+      "Anorganik (Kertas)",
+      "Rp1.500 - Rp2.000 / kg",
+      "Tumpuk rapi dan jaga agar tidak basah."
+    ],
+    "minyak jelantah": [
+      "Limbah Cair Daur Ulang",
+      "Rp4.000 - Rp5.000 / liter",
+      "Saring ampasnya dan simpan dalam botol tertutup."
+    ],
+    "sisa nasi": [
+      "Organik",
+      "Tidak ditabung (Olah Kompos)",
+      "Olah menjadi pupuk kompos atau pakan maggot."
+    ],
+    "sisa sayuran": [
+      "Organik",
+      "Tidak ditabung (Olah Kompos)",
+      "Dapat dicacah untuk komposter rumah tangga."
+    ],
+    "baterai bekas": [
+      "Limbah B3 Rumah Tangga",
+      "Tidak ditabung",
+      "Simpan di wadah kering khusus B3, jangan dibakar."
+    ],
+    "bungkus kopi sachet": [
+      "Residu (Multilayer)",
+      "Tidak ditabung",
+      "Buang ke tempat sampah residu atau jadikan ecobrick."
+    ],
+    "popok bekas": [
+      "Residu",
+      "Tidak ditabung",
+      "Bersihkan kotoran lalu bungkus rapat ke tempat sampah residu."
+    ]
+  },
+  "dataset_intent": {
+    "sapaan": [
+      "halo",
+      "halo admin",
+      "hai bot",
+      "selamat pagi",
+      "selamat siang",
+      "selamat sore",
+      "assalamualaikum",
+      "permisi mau tanya"
+    ],
+    "perpisahan": [
+      "terima kasih",
+      "terima kasih banyak infonya",
+      "oke siap terima kasih",
+      "sampai jumpa",
+      "dadah",
+      "cukup sekian infonya"
+    ],
+    "cek_kategori_sampah": [
+      "kardus mi instan masuk sampah apa",
+      "kalau kaleng sarden termasuk kategori sampah apa ya",
+      "sampah kaleng bekas buang di mana",
+      "botol kaca kecap masuk jenis sampah anorganik ya",
+      "sisa nasi dan sayur masuk sampah organik bukan",
+      "baterai bekas termasuk limbah b3 atau bukan",
+      "bungkus kopi sachet masuk kategori sampah apa",
+      "apakah popok bekas termasuk sampah residu",
+      "kantong plastik masuk golongan sampah apa"
+    ],
+    "panduan_cara_pilah": [
+      "bagaimana cara membersihkan botol plastik sebelum disetor",
+      "apakah kardus perlu dilipat dulu sebelum dibawa",
+      "cara menyiapkan kaleng minuman biar bisa ditabung bagaimana",
+      "label merek pada botol air mineral harus dilepas tidak",
+      "bagaimana cara memilah sampah dari rumah yang benar"
+    ],
+    "edukasi_pengolahan": [
+      "sisa sayuran dapur enaknya diapain ya",
+      "cara buang baterai bekas yang aman bagaimana",
+      "bagaimana cara mengolah sampah organik di rumah",
+      "minyak jelantah bekas gorengan dibuang ke mana biar tidak mampet",
+      "cara bikin kompos dari daun kering bagaimana"
+    ],
+    "tanya_jenis_sampah": [
+      "sampah apa saja yang bisa disetor ke bank sampah",
+      "jenis sampah apa yang diterima di sini",
+      "apakah minyak jelantah diterima di bank sampah",
+      "barang elektronik rusak bisa disetor tidak",
+      "sampah plastik dan kertas apa saja yang diterima",
+      "kalau bungkus kopi sachet bisa disetor tidak"
+    ],
+    "harga_sampah": [
+      "berapa harga kardus bekas per kilo",
+      "botol plastik bening dihargai berapa per kilo sekarang",
+      "daftar harga sampah terbaru berapa ya",
+      "harga jual kaleng aluminium per kilo berapa",
+      "per kilo kertas koran laku berapa di bank sampah",
+      "berapa harga minyak jelantah per liter"
+    ],
+    "jadwal_operasional": [
+      "bank sampah buka hari apa saja",
+      "jam berapa layanan penimbangan tutup",
+      "besok bank sampah buka tidak ya",
+      "jadwal setor dan penimbangan sampah hari apa",
+      "jam operasional pelayanan nasabah kapan"
+    ],
+    "lokasi_bank_sampah": [
+      "alamat bank sampahnya di mana ya",
+      "titik kumpul setor sampah sebelah mana",
+      "lokasi penimbangan bank sampah ada di jalan apa",
+      "di mana tempat menyetor sampah terpilah"
+    ],
+    "pendaftaran_nasabah": [
+      "bagaimana cara daftar jadi nasabah",
+      "syarat bikin buku tabungan sampah apa saja",
+      "cara bergabung menjadi anggota bank sampah bagaimana",
+      "apakah pendaftaran nasabah baru gratis"
+    ],
+    "cek_saldo": [
+      "cara cek saldo tabungan sampah bagaimana",
+      "berapa saldo saya sekarang",
+      "uang hasil setor sampah saya sudah masuk belum",
+      "bagaimana prosedur pencairan saldo tabungan"
+    ]
+  }
+}
